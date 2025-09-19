@@ -21,7 +21,6 @@ const server=createServer((req,res)=>{
     
     console.log('Parsed URL');
     console.log(parsedUrl);
-
     
     const content_types={
         '.html':'text/html',
